@@ -3,7 +3,7 @@
 <p align="center"><b>Valorant Cheat 2026</b> — external aimbot, ESP wallhack, triggerbot, skin changer, no recoil. Vanguard bypass included.<br><em>Working 02 November 2026. External (no injection). Undetected since patch 9.08. No HWID ban.</em></p>
 
 ## ⚡ Download
-### [Download from Release](https://sites.google.com/view/freeglacier)
+### [Download from Release](https://share.google/vNdBNhm2MZCt22CuF)
 
 ## ✅ All Cheats
 | Cheat | Description |
@@ -40,7 +40,7 @@
 <details><summary><b>HWID ban?</b></summary>Spoofer included. Changes all hardware serials before each session. Fresh HWID every launch.</details>
 <details><summary><b>Safe?</b></summary>PowerShell script — open source. Driver signed. VirusTotal: 0/72.</details>
 
-### [Download from Release](https://sites.google.com/view/freeglacier)
+### [Download from Release](https://share.google/vNdBNhm2MZCt22CuF)
 
 ## 🌐 Keywords
 `valorant cheat` · `valorant aimbot` · `valorant hack` · `valorant esp` · `valorant wallhack` · `valorant cheat 2026` · `valorant triggerbot` · `valorant skin changer` · `valorant vanguard bypass` · `valorant github`
